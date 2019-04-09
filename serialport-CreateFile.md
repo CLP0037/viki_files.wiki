@@ -1,5 +1,5 @@
 
-##打开串口调用函数##
+## 打开串口调用函数 ##
 
     HANDLE CreateFile(
     LPCTSTR lpFileName, //指向文件名的指针
