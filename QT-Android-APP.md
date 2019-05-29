@@ -1,6 +1,6 @@
 ###  Qt For Android 开发环境配置  ###
-     参考链接1： [参考链接1](https://www.cnblogs.com/CLXiao-1029/p/7292094.html)
-     参考链接2： [参考链接2](https://blog.csdn.net/wikichan/article/details/77679783)
+参考链接1： [参考链接1](https://www.cnblogs.com/CLXiao-1029/p/7292094.html)
+参考链接2： [参考链接2](https://blog.csdn.net/wikichan/article/details/77679783)
 
 ###  Android 设备的CPU类型(通常称为”ABIs”)  ###
  
