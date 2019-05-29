@@ -1,4 +1,4 @@
-
+![AndroidMainfestxml_config](images/AndroidMainfestxml_config.png)
 
 
 ###  Android 设备的CPU类型(通常称为”ABIs”)  ###
