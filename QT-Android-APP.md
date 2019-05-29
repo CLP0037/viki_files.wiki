@@ -25,7 +25,7 @@ Android系统目前支持以下七种不同的CPU架构：ARMv5，ARMv7 (从2010
 ###  Android API级别  ###
 
 ####  Android平台版本与API级别  ####
-    参考链接：[Android API](https://developer.android.com/about/dashboards/index.html)
+参考链接：[Android API](https://developer.android.com/about/dashboards/index.html)
     ====链接图片 注意：链接图片时图片名称和图片路径都不能包含中文，否则无法正常显示
 ![Android_API](images/Android_API.png)
 
