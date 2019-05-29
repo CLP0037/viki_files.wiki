@@ -33,4 +33,33 @@ Android系统目前支持以下七种不同的CPU架构：ARMv5，ARMv7 (从2010
 Android版本：9
 
 
+####  踩过的坑  ####
+error1:
+ 
+    The value of attribute “name” associated with an element type “item” must not contain the '<' character
+    java.io.IOException: Could not parse XML from android/accounts/annotations.xml
+
+    解决参考链接：https://blog.csdn.net/cvStronger/article/details/86235143
+
+error2:
+
+    C:\Qt\Qt5.9.7\5.9.7\android_armv7\src\android\java\res\values\strings.xml:7: Error: "unsupported_android_version" is 
+    not translated in "de" (German), "el" (Greek), "es" (Spanish), "et" (Estonian), "fa" (Persian), "fr" (French), "id" 
+    (Indonesian), "it" (Italian), "ja" (Japanese), "ms" (Malay), "nb" (Norwegian Bokm氓l), "nl" (Dutch), "pl" (Polish), 
+    "pt-BR" (Portuguese: Brazil), "rs", "ru" (Russian), "zh-CN" (Chinese: China), "zh-TW" (Chinese: Taiwan) 
+    [MissingTranslation]
+    <string name="unsupported_android_version">Unsupported Android version.</string>
+
+     解决参考链接：https://bugreports.qt.io/browse/QTBUG-63952
+
+    This can be fixed with 2 lines of changes in the contained res/values/strings.xml:
+
+    (1)Adding tools namespace:
+    <resources>    
+    to
+    <resources xmlns:tools="http://schemas.android.com/tools">
+    (2)Adding ignore MissingTranslation attribute to said string id:
+    <string name="unsupported_android_version">Text</string>
+    to
+    <string name="unsupported_android_version" tools:ignore="MissingTranslation">Text</string>
 
