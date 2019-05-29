@@ -1,8 +1,9 @@
-
-
+###  Qt For Android 开发环境配置  ###
+     参考链接1： [参考链接1](https://www.cnblogs.com/CLXiao-1029/p/7292094.html)
+     参考链接2： [参考链接2](https://blog.csdn.net/wikichan/article/details/77679783)
 
 ###  Android 设备的CPU类型(通常称为”ABIs”)  ###
-
+ 
 早期的Android系统几乎只支持ARMv5的CPU架构，你知道现在它支持多少种吗？7种！
 
 Android系统目前支持以下七种不同的CPU架构：ARMv5，ARMv7 (从2010年起)，x86 (从2011年起)，MIPS (从2012年起)，ARMv8，MIPS64和x86_64 (从2014年起)，每一种都关联着一个相应的ABI。
@@ -39,6 +40,9 @@ Android系统目前支持以下七种不同的CPU架构：ARMv5，ARMv7 (从2010
 选用机型参数：
 手机型号：Redmi Note7
 Android版本：9
+
+####  注意事项  ####
+    （1）当你引入一个预编译好的.so文件时，你需要检查它被编译所用的平台版本。多个.so文件引入时，最好保证所有.so来自相同的编译平台版本。
 
 
 ####  踩过的坑  ####
