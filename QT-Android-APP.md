@@ -1,4 +1,4 @@
-![AndroidMainfestxml_config](images/AndroidMainfestxml_config.png)
+
 
 
 ###  Android 设备的CPU类型(通常称为”ABIs”)  ###
@@ -24,10 +24,15 @@ Android系统目前支持以下七种不同的CPU架构：ARMv5，ARMv7 (从2010
 ###  Android API级别  ###
 
 ####  Android平台版本与API级别  ####
-    ====链接图片
+    参考链接：[Android API](https://developer.android.com/about/dashboards/index.html)
+    ====链接图片 注意：链接图片时图片名称和图片路径都不能包含中文，否则无法正常显示
 ![Android_API](images/Android_API.png)
 
-![Android_API](images/Android版本与API级别.png)
+####  指定API级别  ####
+    ====QTcreator开发环境指定最低和目标 API 级别
+    AndroidManifest.xml 文件介绍了关于您应用的详细信息，并列出了其支持的 Android 版本。具体而言，<uses-sdk> 元素的 minSdkVersion 
+    和 targetSdkVersion 属性分别表示您的应用兼容的最低 API 级别和作为您的应用设计和测试目标的最高 API 级别。
+![AndroidMainfestxml_config](images/AndroidMainfestxml_config.png)
 
 ###  关于Android APP的测试  ###
 
