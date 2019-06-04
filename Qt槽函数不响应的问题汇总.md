@@ -9,6 +9,7 @@ Qt中不跨线程的话，使用自定义的类型使用signal/slot来传递，�
         connect(thread,SIGNAL(updateSig(MyData)),this,SLOT(updateSlot(MyData)));
 
 总结使用方法如下：
+
      1、注册位置：在第一次使用此类链接跨线程的signal/slot之前，一般在当前类的构造函数中进行注册；
      2、注册方法：在当前类的顶部包含：#include <QMetaType>，构造函数中加入代码：qRegisterMetaType<MyClass>("Myclass")；
      3、Myclass的引用类型需单独注册：qRegisterMetaType<MyClass>("Myclass&")；
