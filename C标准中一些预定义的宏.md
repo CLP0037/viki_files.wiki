@@ -7,7 +7,23 @@
 　　__TIME__ || 源文件编译时间，格式微“hh：mm：ss”
 　　__func__ || 当前所在函数名
 
+示例：
+    int main()
+    {
+        printf( "The file is %s.\n", __FILE__ );
+        printf( "The date is %s.\n", __DATE__ );
+        printf( "The time is %s.\n", __TIME__ );
+        printf( "This is line %d.\n", __LINE__ );
+        printf( "This function is %s.\n", __func__ );
 
+         return 0;
+    }
+    打印信息：
+    The file is debug.c.
+    The date is Jun  6 2012.
+    The time is 09:36:28.
+    This is line 15.
+    This function is main.
 
 
 
