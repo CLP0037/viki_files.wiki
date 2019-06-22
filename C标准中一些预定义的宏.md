@@ -8,7 +8,8 @@
 　　__func__ || 当前所在函数名
 
 示例：
-    int main()
+
+        int main()
     {
         printf( "The file is %s.\n", __FILE__ );
         printf( "The date is %s.\n", __DATE__ );
