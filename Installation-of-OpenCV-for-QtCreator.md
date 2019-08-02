@@ -9,6 +9,7 @@
 4.设置PATH环境变量：C:\Qt\Qt5.12.2\Tools\mingw730_64\bin，以确保编译时能链接到MinGW编译器
 
 5.启动cmake-gui.exe
+
         （1）Where is the source code:  D:/OpenCV_2.4.9/opencv/sources
         （2）Where to build the binaries:  D:/OpenCV_2.4.9/opencv_bin
         （3）点击configure配置编译器：
