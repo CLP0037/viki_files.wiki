@@ -30,3 +30,13 @@
         （5）运行Generate
 
   6.命令行窗体切换至路径D:/OpenCV_2.4.9/opencv_bin，运行mingw32-make  
+
+
+
+### Python+OpenCV ###
+
+  以管理员身份运行cmd或PowerShell。依次输入以下命令：
+
+     pip install --upgrade setuptools
+     pip install numpy Matplotlib
+     pip install opencv-python
