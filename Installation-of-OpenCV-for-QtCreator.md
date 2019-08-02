@@ -27,5 +27,6 @@
              Qt5Concurrent_DIR：  C:/Qt/Qt5.12.2/5.12.2/mingw73_64/lib/cmake/Qt5OpenGL
              Qt5Concurrent_DIR：  C:/Qt/Qt5.12.2/5.12.2/mingw73_64/lib/cmake/Qt5Test
              Qt5Concurrent_DIR：  C:/Qt/Qt5.12.2/5.12.2/mingw73_64/lib/cmake/Qt5Widgets
+        （5）运行Generate
 
   6.命令行窗体切换至路径D:/OpenCV_2.4.9/opencv_bin，运行mingw32-make  
