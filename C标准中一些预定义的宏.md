@@ -1,6 +1,7 @@
 打印日志时，对于__FILE__，__LINE__，__func__这样的宏，在调试程序时是很有用的，因为你可以很容易的知道程序运行到了哪个文件的那一行，是哪个函数。
 
-    __PRETTY_FUNCTION __ 获取完整的函数头信息（Ubuntu可以调用，但是win+msvc提示 error C2065: “__PRETTY_FUNCTION__”: 未声明的标识符，用__FUCCTION__就可以了）
+    __PRETTY_FUNCTION __ 获取完整的函数头信息
+    （Ubuntu可以调用，但是win+msvc提示 error C2065: “__PRETTY_FUNCTION__”: 未声明的标识符，用__FUCCTION__就可以了）
 
 　  __DATE__ ： 进行预处理的日期（“Mmm dd yyyy”形式的字符串文字） 
 
