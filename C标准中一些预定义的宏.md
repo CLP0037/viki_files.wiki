@@ -3,15 +3,15 @@
     __PRETTY_FUNCTION __ 获取完整的函数头信息
     （Ubuntu可以调用，但是win+msvc提示 error C2065: “__PRETTY_FUNCTION__”: 未声明的标识符，用__FUCCTION__就可以了）
 
-　  __DATE__ ： 进行预处理的日期（“Mmm dd yyyy”形式的字符串文字） 
+　   __DATE__ ： 进行预处理的日期（“Mmm dd yyyy”形式的字符串文字） 
 
-　　__FILE__ ： 代表当前源代码文件名的字符串文字 
+　　 __FILE__ ： 代表当前源代码文件名的字符串文字 
 
-　　__LINE__ ： 代表当前源代码中的行号的整数常量 
+　　 __LINE__ ： 代表当前源代码中的行号的整数常量 
 
-　　__TIME__ ： 源文件编译时间，格式微“hh：mm：ss” 
+　　 __TIME__ ： 源文件编译时间，格式微“hh：mm：ss” 
 
-　　__func__ 或 __FUNCTION__  ： 当前所在函数名 
+　　 __func__ 或 __FUNCTION__  ： 当前所在函数名 
 
 示例：
 
