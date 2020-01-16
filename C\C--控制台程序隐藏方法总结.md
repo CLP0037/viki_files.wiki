@@ -7,9 +7,13 @@
 #pragma comment( linker, "/subsystem:\"windows\" /entry:\"mainCRTStartup\"" ) // 设置连接器选项   隐藏DOS黑窗口
 
 在VC下，连接器对控制台程序设置的入口函数是 mainCRTStartup，mainCRTStartup 再调用你自己编写的 main 函数；
+
 对图形用户界面（GUI）程序设置的入口函数是 WinMainCRTStartup，WinMainCRTStartup 调用你自己写的 WinMain 函数。
+
 具体设置哪个入口点是由连接器的“/subsystem:”选项参数确定的，它告诉操作系统如何运行编译生成的.EXE文件。
+
 可以指定四种方 式：“CONSOLE|WINDOWS|NATIVE|POSIX”
+
 如果这个选项参数的值为“WINDOWS”，则表示该应用程序运行时不需要控制台，有 关连接器参数选项的详细说明请参考 MSDN 库。
 
 
@@ -34,6 +38,7 @@
 说明：使用API函数隐藏自身窗口，在编译器下运行和直接运行exe文件，会有黑框快速闪过的痕迹
 
 示例：
+
         #include<windows.h>
         int main()
         {
@@ -54,6 +59,7 @@
 有很多外部隐藏调用的方法，只要你的知识面足够宽那么解决方法就会足够多，比如，C/C++、C#、Java、Python、Ruby、VB、Delphi等等都可以
 
 示例（C/C++）：
+
         #include<windows.h>
         int main()
         {
@@ -62,6 +68,7 @@
         }
 
 示例（VBScript）：
+
         set objShell=wscript.createObject("wscript.shell")  
         iReturn=objShell.Run("你的程序.exe", 0, FALSE)  
  
