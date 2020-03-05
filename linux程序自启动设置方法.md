@@ -158,7 +158,7 @@
 
         WantedBy=multi-user.target
 
-    （3）设置服务自启动：
+    （2）设置服务自启动：
       $ sudo systemctl enable testboot.service
 
   注意：这个方法与上一个方法类似都是通过服务启动，所以如果两种方法同时使用要注意不能使用同个服务名。
