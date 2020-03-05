@@ -7,6 +7,10 @@ Desktop entries (.desktop): files describing information about an application su
 https://freedesktop.org/wiki/Specifications/desktop-entry-spec/
 
 
-参见网页：https://www.ibm.com/developerworks/cn/linux/l-cn-dtef/index.html
+参见网页：
+
+https://www.ibm.com/developerworks/cn/linux/l-cn-dtef/index.html
+
+https://blog.csdn.net/Future_promise/article/details/78215201
 
 ====== 待解读并总结
