@@ -12,6 +12,7 @@ https://github.com/probonopd/linuxdeployqt.git
 ### linuxdeployqt 安装 ###
 
 方法一：直接下载release安装包
+
         （1）https://github.com/probonopd/linuxdeployqt/releases页面下载linuxdeployqt-6-x86_64.AppImage
         （2）将下载的linuxdeployqt-6-x86_64.AppImage重命名为linuxdeployqt
                 sudo mv linuxdeployqt-continuous-x86_64.AppImage linuxdeployqt
