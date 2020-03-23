@@ -66,7 +66,13 @@ Setting the Screen Resolution of your Raspberry Pi
 
 ##### /boot/config.txt #####
 
+参考：[完整的Raspberry Pi配置说明](http://www.roboby.com/raspberry-pi-configuration-settings.html)
+
+tvservice -s 查看显示器状态
+
     sudo vim /boot/config.txt
+
+
 
     For the CEA Group(电视规格分辨率)
         hdmi_group=1
