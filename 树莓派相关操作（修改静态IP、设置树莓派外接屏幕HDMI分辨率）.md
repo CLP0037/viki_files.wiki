@@ -1,4 +1,11 @@
 
+### 修改树莓派密码 ###
+
+Raspberry pi 系统中的Raspbian,默认用户是pi 密码为raspberry
+
+修改pi用户密码:
+
+    sudo passwd pi
 
 ### 修改静态IP ###
 
