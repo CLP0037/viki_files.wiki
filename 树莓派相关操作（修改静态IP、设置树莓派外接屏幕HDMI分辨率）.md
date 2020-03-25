@@ -9,9 +9,9 @@ Raspberry pi 系统中的Raspbian,默认用户是pi 密码为raspberry
 
 ### 树莓派允许远程桌面登录 ###
 
-    1）安装vncserver
+    1）使用Vnc远程连接树莓派桌面：安装vncserver
         sudo apt-get install tightvncserver
-    2）安装xrdp
+    2）使用xrdp远程连接树莓派：安装xrdp
         sudo apt-get install xrdp
     3）安装vnc4server tightvncserver
         sudo apt-get install vnc4server tightvncserver
