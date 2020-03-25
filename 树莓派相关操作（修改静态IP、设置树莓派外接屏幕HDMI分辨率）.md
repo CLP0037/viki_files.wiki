@@ -7,6 +7,16 @@ Raspberry pi 系统中的Raspbian,默认用户是pi 密码为raspberry
 
     sudo passwd pi
 
+### 树莓派允许远程桌面登录 ###
+
+    1）安装vncserver
+        sudo apt-get install tightvncserver
+    2）安装xrdp
+        sudo apt-get install xrdp
+    3）安装vnc4server tightvncserver
+        sudo apt-get install vnc4server tightvncserver
+    4）win+R，输入mstsc，进入远程登录桌面，输入树莓派的ip地址，点击连接
+
 ### 修改静态IP ###
 
 参考：https://raspberrypi.stackexchange.com/questions/39785/dhcpcd-vs-etc-network-interfaces
