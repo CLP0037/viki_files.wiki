@@ -29,11 +29,8 @@
     报错原因:系统函数与Qt的min函数冲突导致
 
     解决方案:
-
     static inline qint64 nullJd() { return std::numeric_limits<qint64>::min(); }
-
     改为：
-
     static inline qint64 nullJd() { return (std::numeric_limits<qint64>::min)(); }
 
 
