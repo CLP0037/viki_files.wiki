@@ -24,5 +24,16 @@
 
     QT里用新下的版本实现以前跑通的代码，出现类似上边的错误，把新加的文件，用记事本打开再保存一下再运行（natepad查看保存后为UTF8BOM编码格式）
 
+### QT5.0 以上版本qdatetime.h:122: error: C2589: “(”:“::”右边的非法标记 ### 
+
+    报错原因:系统函数与Qt的min函数冲突导致
+
+    解决方案:
+
+    static inline qint64 nullJd() { return std::numeric_limits<qint64>::min(); }
+
+    改为：
+
+    static inline qint64 nullJd() { return (std::numeric_limits<qint64>::min)(); }
 
 
