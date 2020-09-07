@@ -35,4 +35,6 @@
 
 ### QT creator打开项目后频繁出现"无响应" ### 
     
-    找到qt在电脑中的用户数据目录，如win下用户名为a的用户路径：C:\Users\a\AppData\Roaming\QtProject\qtcreator，删除大量的缓存文件
+    （1）找到qt在电脑中的用户数据目录，如win下用户名为a的用户路径：C:\Users\a\AppData\Roaming\QtProject\qtcreator，删除大量的缓存文件
+    （2）关闭网易有道词典的“取词”、“划词”功能，与QT冲突
+
