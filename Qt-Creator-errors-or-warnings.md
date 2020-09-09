@@ -38,3 +38,15 @@
     （1）找到qt在电脑中的用户数据目录，如win下用户名为a的用户路径：C:\Users\a\AppData\Roaming\QtProject\qtcreator，删除大量的缓存文件
     （2）关闭网易有道词典的“取词”、“划词”功能，与QT冲突
 
+
+
+
+
+
+### warning C4100: “***”: 未引用的形参 ### 
+
+去掉警告方法：
+
+    （1）以在参数调用对应得函数里面使用： Q_UNUSED （***）
+    （2）在 .pro文件里面添加 ：QMAKE_CXXFLAGS +=  -Wno-unused-parameter
+
