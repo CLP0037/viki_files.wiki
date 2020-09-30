@@ -46,7 +46,9 @@
 ### warning C4100: “***”: 未引用的形参 ### 
 
 去掉警告方法：
-
+     
     （1）以在参数调用对应得函数里面使用： Q_UNUSED （***）
-    （2）在 .pro文件里面添加 ：QMAKE_CXXFLAGS +=  -Wno-unused-parameter
 
+     
+    （2）在 .pro文件里面添加 ：QMAKE_CXXFLAGS +=  -Wno-unused-parameter
+         windows下会报错：无效的数值参数“/Wno-unused-parameter”
