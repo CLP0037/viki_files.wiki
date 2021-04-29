@@ -12,3 +12,8 @@
             CONFIG += dll #CONFIG += staticlib
             CONFIG += shared
         这样编译才能同时生成*.dll和*.lib文件
+        3.文件拷贝部署
+            将Qt5Ftp.dll Qt5Ftpd.dll拷贝到D:\Qt\Qt5.12.2\5.12.2\msvc2017\bin
+            将Qt5Ftpd.lib、Qt5Ftp.lib、Qt5Ftpd.prl、Qt5Ftp.prl 拷贝至D:\Qt\Qt5.12.2\5.12.2\msvc2017\lib
+            将 qftp.h、qurlinfo.h 拷贝至 D:\Qt\Qt5.12.2\5.12.2\msvc2017\include\QtNetwork，并新建一个名为 QFtp 的文件
+            （没有后缀名），然后用本写入 #include "qftp.h"
