@@ -9,6 +9,6 @@
             CONFIG += static
             CONFIG -= shared
         改为
-            CONFIG += staticlib
+            CONFIG += dll #CONFIG += staticlib
             CONFIG += shared
         这样编译才能同时生成*.dll和*.lib文件
